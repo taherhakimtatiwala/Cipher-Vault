@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="ciphervault_encrypted.db" />
+        <exclude domain="sharedpref" path="cipher_vault_biometrics.xml" />
+        <exclude domain="root" path="vault_blobs" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="database" path="ciphervault_encrypted.db" />
+        <exclude domain="sharedpref" path="cipher_vault_biometrics.xml" />
+        <exclude domain="root" path="vault_blobs" />
+    </device-transfer>
+</data-extraction-rules>

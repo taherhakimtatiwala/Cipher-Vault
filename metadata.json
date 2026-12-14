@@ -1,0 +1,8 @@
+{
+  "name": "Remix CipherVault by tt",
+  "description": "A secure multi-vault application using PIN-based routing for plausible deniability and robust AES-256 encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calculator Body -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M32,24 H76 A6,6 0 0 1 82,30 V78 A6,6 0 0 1 76,84 H32 A6,6 0 0 1 26,78 V30 A6,6 0 0 1 32,24 Z" />
+    <!-- Screen Display -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M32,30 H76 A2,2 0 0 1 78,32 V42 A2,2 0 0 1 76,44 H32 A2,2 0 0 1 30,42 V32 A2,2 0 0 1 32,30 Z" />
+    <!-- Buttons -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M34,50 H44 V58 H34 Z M48,50 H58 V58 H48 Z M34,62 H44 V70 H34 Z M48,62 H58 V70 H48 Z M34,74 H58 V80 H34 Z" />
+    <!-- Accent Orange Operator Keys -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M62,50 H74 V58 H62 Z M62,62 H74 V80 H62 Z" />
+</vector>

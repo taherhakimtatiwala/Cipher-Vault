@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CipherVault</string>
+    <string name="skin_calculator_label">Calculator</string>
+    <string name="skin_notes_label">Notes</string>
+    <string name="skin_flashlight_label">Flashlight</string>
+</resources>

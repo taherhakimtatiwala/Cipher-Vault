@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Light Beam Cones -->
+    <path
+        android:fillColor="#38FDE047"
+        android:pathData="M54,42 L26,20 L82,20 Z" />
+    <path
+        android:fillColor="#80FACC15"
+        android:pathData="M54,42 L34,20 L74,20 Z" />
+    <!-- Flashlight Head -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M44,42 H64 L68,52 H40 Z" />
+    <!-- Flashlight Lens / Ring -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M43,40 H65 V44 H43 Z" />
+    <!-- Flashlight Body / Handle -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M46,52 H62 V80 A3,3 0 0 1 59,83 H49 A3,3 0 0 1 46,80 Z" />
+    <!-- Power Switch -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M51,60 H57 V68 H51 Z" />
+</vector>
